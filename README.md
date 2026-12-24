@@ -1,6 +1,6 @@
 # 👋 Привет! Я Виталий
 
-Fullstack-разработчик (Django + React, pyTelegramBotAPI/Aiogram)
+Fullstack-разработчик (Django + React, pyTelegramBotAPI/Aiogram). Занимаюсь разработкой веб-приложений и телеграм-ботов, изучаю новые технологии.
 
 <br/>
 
